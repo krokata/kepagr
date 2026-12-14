@@ -32,29 +32,17 @@
         #result { font-size: 42px; font-weight: bold; color: #d9534f; line-height: 1.1; }
         .result-label { font-size: 15px; color: #0056b3; font-weight: bold; }
 
-        /* Μικρότερα πλαίσια αριθμών σε μία γραμμή */
-        .input-group { 
-            margin-bottom: 8px; 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
-            background: #f8f9fa;
-            padding: 6px 12px;
-            border-radius: 10px;
-            border: 1px solid #e2e8f0;
-        }
-        label { font-size: 14px; color: #444; font-weight: bold; }
+        /* Μικρά πλαίσια εισαγωγής */
+        .input-group { margin-bottom: 8px; text-align: left; }
+        label { font-size: 12px; color: #666; font-weight: bold; margin-left: 4px; display: block; margin-bottom: 2px; }
         input { 
-            width: 85px; 
+            width: 100%; 
             padding: 7px 10px; 
-            border: 2px solid #ccc; 
+            border: 1.5px solid #ddd; 
             border-radius: 8px; 
-            font-size: 16px; 
-            font-weight: bold;
-            text-align: center;
+            font-size: 15px; 
             box-sizing: border-box; 
             outline: none; 
-            background: white;
         }
         input:focus { border-color: #0056b3; }
     </style>
@@ -81,9 +69,6 @@
         <div class="input-group"><label>5ο Ποσοστό %</label><input type="number" inputmode="decimal" class="pct" oninput="check(this); calc()"></div>
         <div class="input-group"><label>6ο Ποσοστό %</label><input type="number" inputmode="decimal" class="pct" oninput="check(this); calc()"></div>
         <div class="input-group"><label>7ο Ποσοστό %</label><input type="number" inputmode="decimal" class="pct" oninput="check(this); calc()"></div>
-        <div class="input-group"><label>8ο Ποσοστό %</label><input type="number" inputmode="decimal" class="pct" oninput="check(this); calc()"></div>
-        <div class="input-group"><label>9ο Ποσοστό %</label><input type="number" inputmode="decimal" class="pct" oninput="check(this); calc()"></div>
-        <div class="input-group"><label>10ο Ποσοστό %</label><input type="number" inputmode="decimal" class="pct" oninput="check(this); calc()"></div>
     </div>
 </div>
 
